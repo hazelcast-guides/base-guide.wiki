@@ -4,7 +4,7 @@ This repository contains the base template for Hazelcast integration module guid
 
 1. Clone this repository to your local
 2. Develop your guide
-3. Update the `README.adoc` (Check comments for sections details)
+3. Update `antora.yml` and `index.adoc` under `doc` folder. (Check the comments for details)
 4. Push to a new repository under `hazelcast-guides`
 
 ## Tools
